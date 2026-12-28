@@ -13,7 +13,7 @@ const seo = {
   og: {
     title: "Muhammad Usman Bin Zahid Portfolio",
     type: "website",
-    url: "<YOUR-VERCEL-URL>",
+    url: "https://portfolio-fq-weld.vercel.app/",
   },
 };
 
@@ -169,7 +169,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "Here are the web development projects I have built using HTML, CSS, and JavaScript as I continue growing as a front-end developer.",
+    "Here are selected full-stack, Python, and front-end projects I have built—ranging from telehealth web applications and code-watermarking tools to responsive literary websites.",
   avatar_image_path: "projects_image.svg",
 };
 

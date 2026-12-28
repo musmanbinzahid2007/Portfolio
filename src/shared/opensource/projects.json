@@ -1,24 +1,42 @@
 {
   "data": [
     {
-      "id": "myntra-clone",
-      "name": "Myntra",
-      "createdAt": "2026-08-08T00:00:00Z",
-      "url": "https://myntra-eight-omega.vercel.app/",
-      "description": "A front-end e-commerce web project inspired by Myntra, built using HTML, CSS, and JavaScript.",
+      "id": "my-virtual-clinic",
+      "name": "My Virtual Clinic",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "url": "https://my-virtual-clinic.netlify.app/",
+      "description": "A full-stack telehealth platform featuring Admin, Doctor, and Patient portals, built with React, Fastify, PostgreSQL, Socket.IO real-time chat, video consultations, and OTP authentication.",
       "isFork": false,
       "languages": [
         {
-          "name": "HTML",
-          "iconifyClass": "logos-html-5"
+          "name": "React",
+          "iconifyClass": "logos-react"
         },
         {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
+          "name": "Node.js",
+          "iconifyClass": "logos-nodejs-icon"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "logos-postgresql"
         },
         {
           "name": "JavaScript",
           "iconifyClass": "logos-javascript"
+        }
+      ]
+    },
+    {
+      "id": "nightshade-py",
+      "name": "Nightshade-Py",
+      "createdAt": "2026-12-10T00:00:00Z",
+      "url": "https://nightshade-py.vercel.app/",
+      "description": "A Python source-code watermarking tool built for HACK DAY UETT 2026 that uses Abstract Syntax Tree (AST) parsing to embed invisible fingerprints while preserving code behavior, with API endpoints for embedding, detection, and reformatting-attack testing.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
         }
       ]
     },
