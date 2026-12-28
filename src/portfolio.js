@@ -13,7 +13,7 @@ const seo = {
   og: {
     title: "Muhammad Usman Bin Zahid Portfolio",
     type: "website",
-    url: "https://portfolio-fq-weld.vercel.app/",
+    url: "https://muhammadusmanbinzahid.vercel.app/",
   },
 };
 
