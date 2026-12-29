@@ -43,7 +43,7 @@
     {
       "id": "poetry-of-poets",
       "name": "Poetry of Poets",
-      "createdAt": "2026-01-01T00:00:00Z",
+      "createdAt": "2026-10-01T00:00:00Z",
       "url": "https://poetrybypoets.vercel.app/",
       "description": "A personal literary website titled Poetry of Poets, designed and built using HTML, CSS, and JavaScript.",
       "isFork": false,
