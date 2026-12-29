@@ -25,7 +25,7 @@ const greeting = {
   subTitle:
     "Full-Stack Developer skilled in HTML, CSS, JavaScript, and Python, building clean, responsive web applications with modern frameworks and databases like React, Node.js, and PostgreSQL.",
   resumeLink:
-    "https://drive.google.com/file/d/1nIUIBUEqf0W_65cYRdBknIsC9_61zaGU/view?usp=sharing",
+    "/Muhammad Usman Bin Zahid - Full-Stack Developer Resume.pdf",
   portfolio_repository: "https://github.com/musmanbinzahid2007/Portfolio",
   githubProfile: "https://github.com/musmanbinzahid2007",
 };
