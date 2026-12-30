@@ -5,7 +5,7 @@
       "name": "My Virtual Clinic",
       "createdAt": "2026-12-23T00:00:00Z",
       "url": "https://my-virtual-clinic.netlify.app/",
-      "description": "A full-stack telehealth platform featuring Admin, Doctor, and Patient portals, built with React, Fastify, PostgreSQL, Socket.IO real-time chat, video consultations, and OTP authentication.",
+      "description": "A collaborative full-stack telehealth platform built with React, Fastify, PostgreSQL, and Socket.IO to streamline online consultations. Supports role-based Admin, Doctor, and Patient portals with approval workflows, appointment scheduling, OTP authentication, real-time chat, and video consultations.",
       "isFork": false,
       "languages": [
         {
@@ -31,7 +31,7 @@
       "name": "Nightshade-Py",
       "createdAt": "2026-12-10T00:00:00Z",
       "url": "https://nightshade-py.vercel.app/",
-      "description": "A Python source-code watermarking tool built for HACK DAY UETT 2026 that uses Abstract Syntax Tree (AST) parsing to embed invisible fingerprints while preserving code behavior, with API endpoints for embedding, detection, and reformatting-attack testing.",
+      "description": "A Python source-code watermarking and protection web app created for HACK DAY UETT 2026 to help protect code authorship. Uses Abstract Syntax Tree (AST) parsing to embed invisible fingerprints while preserving behavior, with endpoints for embedding, detection, and stress-testing against reformatting, renaming, comment stripping, and AI rewrites.",
       "isFork": false,
       "languages": [
         {
@@ -43,9 +43,9 @@
     {
       "id": "poetry-of-poets",
       "name": "Poetry of Poets",
-      "createdAt": "2026-10-01T00:00:00Z",
+      "createdAt": "2026-01-01T00:00:00Z",
       "url": "https://poetrybypoets.vercel.app/",
-      "description": "A personal literary website titled Poetry of Poets, designed and built using HTML, CSS, and JavaScript.",
+      "description": "A bilingual literary web application showcasing classic and modern poetry in a clean, distraction-free reading layout. Designed and built with semantic HTML, responsive CSS, and interactive JavaScript, and deployed on Vercel for fast desktop and mobile browsing.",
       "isFork": false,
       "languages": [
         {

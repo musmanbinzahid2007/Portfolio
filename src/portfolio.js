@@ -7,11 +7,11 @@ const settings = {
 
 // SEO Related settings
 const seo = {
-  title: "Muhammad Usman Bin Zahid's Portfolio",
+  title: "Muhammad Usman Bin Zahid | Full-Stack Developer in Pakistan",
   description:
-    "A passionate Software Engineering undergraduate student and Full-Stack Developer focused on building clean, responsive, and impactful web applications.",
+    "Full-Stack Developer serving Karachi, Islamabad, Rawalpindi, and clients across Pakistan. Custom websites and React, Node.js, Python & PostgreSQL web apps.",
   og: {
-    title: "Muhammad Usman Bin Zahid Portfolio",
+    title: "Muhammad Usman Bin Zahid | Full-Stack Developer",
     type: "website",
     url: "https://muhammadusmanbinzahid.vercel.app/",
   },
@@ -23,9 +23,9 @@ const greeting = {
   logo_name: "UsmanZahid", // Shortened so it fits cleanly next to the mobile menu icon
   nickname: "One Man Army",
   subTitle:
-    "Full-Stack Developer skilled in HTML, CSS, JavaScript, and Python, building clean, responsive web applications with modern frameworks and databases like React, Node.js, and PostgreSQL.",
+    "Full-Stack Developer helping startups, clinics, and local businesses build fast, responsive websites and custom web applications with React, Node.js, Python, and PostgreSQL. Serving clients in Karachi, Islamabad, Rawalpindi, and remotely across Pakistan.",
   resumeLink:
-    "/Muhammad Usman Bin Zahid - Full-Stack Developer Resume.pdf",
+    "https://drive.google.com/file/d/1nIUIBUEqf0W_65cYRdBknIsC9_61zaGU/view?usp=sharing",
   portfolio_repository: "https://github.com/musmanbinzahid2007/Portfolio",
   githubProfile: "https://github.com/musmanbinzahid2007",
 };
@@ -54,12 +54,12 @@ const socialMediaLinks = [
 const skills = {
   data: [
     {
-      title: "Full-Stack Development",
+      title: "Full-Stack Web Development Services",
       fileName: "FullStackImg",
       skills: [
-        "⚡ Building responsive, mobile-friendly front-end interfaces using HTML5, CSS3, JavaScript, and React",
-        "⚡ Developing back-end APIs, real-time features, and database-driven web applications with Node.js, Fastify, Python, Socket.IO, and PostgreSQL",
-        "⚡ Managing version control, testing, and deploying live full-stack projects with Git, GitHub, Vercel, and Netlify",
+        "⚡ Custom business websites, responsive landing pages, and mobile-friendly front-end interfaces built with HTML5, CSS3, JavaScript, and React",
+        "⚡ Full-stack web applications, dashboards, booking portals, REST APIs, real-time chat, and PostgreSQL databases using Node.js, Fastify, Socket.IO, and Python",
+        "⚡ Clean Git/GitHub workflows, security-minded setup, live deployment on Vercel and Netlify, plus ongoing updates and maintenance for clients in Karachi, Islamabad, Rawalpindi, and across Pakistan",
       ],
       softwareSkills: [
         {
@@ -168,7 +168,7 @@ const experience = {
   title: "Experience",
   subtitle: "Work, Internship and Volunteership",
   description:
-    "I am an undergraduate Software Engineering student focused on building real-world, full-stack web applications. Skilled in HTML, CSS, JavaScript, React, Node.js, Python, and PostgreSQL, I continuously ship responsive front-end interfaces and reliable back-end systems and look forward to contributing to collaborative engineering teams.",
+    "I am an undergraduate Software Engineering student and Full-Stack Developer focused on building real-world web applications. Skilled in HTML, CSS, JavaScript, React, Node.js, Python, and PostgreSQL, I ship responsive front-end interfaces and reliable back-end systems for clients in Karachi, Islamabad, Rawalpindi, and across Pakistan.",
   header_image_path: "experience.svg",
   sections: [
     {
@@ -195,7 +195,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "Here are selected full-stack, Python, and front-end projects I have built—ranging from telehealth web applications and code-watermarking tools to responsive literary websites.",
+    "Selected full-stack, Python, and front-end projects—covering telehealth portals, AST-based code watermarking, and responsive literary web design.",
   avatar_image_path: "projects_image.svg",
 };
 
@@ -215,7 +215,7 @@ const contactPageData = {
     title: "Contact Me",
     profile_image_path: "usman_profile.png", // Upload usman_profile.png into src/assests/images/
     description:
-      "I am available on GitHub, LinkedIn, and Email. Feel free to reach out to me—I will reply within 24 hours. I am always excited to connect, collaborate, and explore new full-stack technologies.",
+      "I am available on GitHub, LinkedIn, and Email for clients in Karachi, Islamabad, Rawalpindi, and across Pakistan. Feel free to reach out—I reply within 24 hours to discuss your website, web app, or collaboration.",
   },
   blogSection: {
     title: "Blogs",
