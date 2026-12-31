@@ -25,7 +25,7 @@ const greeting = {
   subTitle:
     "Full-Stack Developer helping startups, clinics, and local businesses build fast, responsive websites and custom web applications with React, Node.js, Python, and PostgreSQL. Serving clients in Karachi, Islamabad, Rawalpindi, and remotely across Pakistan.",
   resumeLink:
-    "https://drive.google.com/file/d/1nIUIBUEqf0W_65cYRdBknIsC9_61zaGU/view?usp=sharing",
+    "Muhammad Usman Bin Zahid - Full-Stack Developer Resume.pdf",
   portfolio_repository: "https://github.com/musmanbinzahid2007/Portfolio",
   githubProfile: "https://github.com/musmanbinzahid2007",
 };
