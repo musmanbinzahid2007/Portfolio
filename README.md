@@ -4,7 +4,7 @@ A responsive personal developer portfolio built with **React**, **HTML5**, **CSS
 
 ## Live Website
 
-🔗 **[View Live Portfolio](https://portfolio-fq-weld.vercel.app/)**
+🔗 **[View Live Portfolio](https://muhammadusmanbinzahid.vercel.app/)**
 
 ## Sections Included
 
