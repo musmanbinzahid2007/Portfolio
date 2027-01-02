@@ -14,12 +14,12 @@
       content="Muhammad Usman Bin Zahid, Full-Stack Developer, Karachi, Islamabad, Rawalpindi, Pakistan, React, Node.js, Python, PostgreSQL, Portfolio"
     />
     <meta name="author" content="Muhammad Usman Bin Zahid" />
-    <meta name="application-name" content="Muhammad Usman Bin Zahid's Portfolio" />
+    <meta name="application-name" content="Muhammad Usman Bin Zahid" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://muhammadusmanbinzahid.vercel.app/" />
 
     <!-- Open Graph / Social Previews -->
-    <meta property="og:site_name" content="Muhammad Usman Bin Zahid Portfolio" />
+    <meta property="og:site_name" content="Muhammad Usman Bin Zahid" />
     <meta property="og:title" content="Muhammad Usman Bin Zahid | Full-Stack Developer" />
     <meta
       property="og:description"
@@ -39,14 +39,9 @@
     />
     <meta name="twitter:image" content="https://muhammadusmanbinzahid.vercel.app/icons/android-chrome-512x512.png" />
 
-    <!-- Favicon & App Icons (matched to your public/icons/ folder) -->
-    <link rel="shortcut icon" href="%PUBLIC_URL%/icons/favicon.ico" />
-    <link rel="icon" type="image/png" sizes="16x16" href="%PUBLIC_URL%/icons/favicon-16x16.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="%PUBLIC_URL%/icons/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="%PUBLIC_URL%/icons/android-icon-192x192.png" />
-    <link rel="icon" type="image/png" sizes="512x512" href="%PUBLIC_URL%/icons/android-chrome-512x512.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="%PUBLIC_URL%/icons/apple-icon-180x180.png" />
-
+    <!-- Favicon & App Icons (single clean rel="icon" for Google Search + Apple icon + manifest) -->
+    <link rel="icon" type="image/png" sizes="192x192" href="https://muhammadusmanbinzahid.vercel.app/icons/android-icon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://muhammadusmanbinzahid.vercel.app/icons/apple-icon-180x180.png" />
     <link rel="manifest" href="%PUBLIC_URL%/icons/site.webmanifest" />
     <meta name="theme-color" content="#000000" />
 
@@ -58,11 +53,18 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/canvasjs/1.7.0/canvasjs.min.js"></script>
 
-    <!-- Unified Structured Data: Person + ProfessionalService + FAQPage -->
+    <!-- Unified Structured Data: WebSite + Person + ProfessionalService + FAQPage -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://muhammadusmanbinzahid.vercel.app/#website",
+            "name": "Muhammad Usman Bin Zahid",
+            "alternateName": ["muhammadusmanbinzahid.vercel.app"],
+            "url": "https://muhammadusmanbinzahid.vercel.app/"
+          },
           {
             "@type": "Person",
             "@id": "https://muhammadusmanbinzahid.vercel.app/#person",
@@ -90,8 +92,7 @@
               "PostgreSQL",
               "Socket.IO",
               "Responsive Web Design",
-              "Vercel",
-              "Netlify"
+              "Vercel"
             ],
             "sameAs": [
               "https://github.com/musmanbinzahid2007",
